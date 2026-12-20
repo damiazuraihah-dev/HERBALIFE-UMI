@@ -5,6 +5,7 @@ rujukan/*
 !*/.keep
 *.words.json
 broll/*
+!broll/.keep
 muzik/*
 !muzik/BACA.txt
 studio-setting.md
